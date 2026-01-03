@@ -1,0 +1,19 @@
+.header{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #1e90ff;
+}
+.body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: large;
+}
+.mid:hover{
+    background-color: #e6f7ff;
+}
+.mid{
+    text-align: center;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
